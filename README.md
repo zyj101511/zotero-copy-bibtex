@@ -1,6 +1,6 @@
 # Copy BibTeX for Zotero
 
-在 Zotero 10 中右键复制一篇或多篇文献的完整 BibTeX 条目，直接粘贴到 Overleaf 项目的 `.bib` 文件。
+在 Zotero 10 中右键复制一篇或多篇文献的完整 BibTeX 条目。
 
 ## 安装
 
